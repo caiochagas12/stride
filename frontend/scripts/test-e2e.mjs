@@ -268,13 +268,13 @@ try {
 } finally {
   try { await context?.close(); }
   catch (error) { console.error('Browser context cleanup failed.', error); process.exitCode = 1; }
-  try { await browser?.close(); }
-  catch (error) { console.error('Browser cleanup failed.', error); process.exitCode = 1; }
   if (demoVideo && run && !process.exitCode) {
     const target = join(run, 'evidence/stride-portfolio-demo.webm');
     await demoVideo.saveAs(target);
     console.log(JSON.stringify({ video: target, scope: 'Synthetic data and controlled model, recorded in desktop Chrome at a mobile viewport.' }));
   }
+  try { await browser?.close(); }
+  catch (error) { console.error('Browser cleanup failed.', error); process.exitCode = 1; }
   if (run) {
     try {
       const cleanup = command('stop', run);
