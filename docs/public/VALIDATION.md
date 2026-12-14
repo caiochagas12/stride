@@ -5,7 +5,7 @@ This report covers the local, sanitized portfolio candidate. It is not a publica
 ## Candidate identity
 
 - Baseline received for verification: `e33f3b8`.
-- Current candidate includes two local-only E2E recording-harness fixes and this verification evidence. Its final commit is recorded in the release handoff after the last gate.
+- Current candidate includes two local-only E2E recording-harness fixes and the verification evidence tracked in this candidate.
 - The candidate has no remote configured. The temporary clean clone points only to this local candidate.
 - The clean clone was created without hard links and installed the locked Python and frontend dependencies in a new environment.
 
@@ -20,7 +20,7 @@ This report covers the local, sanitized portfolio candidate. It is not a publica
 - Offline shell check: passed.
 - PWA artifact check: passed.
 - E2E: **8 of 8 checks passed** in installed headless Chrome using a disposable SQLite database, synthetic records, and a simulated model. Coverage includes draft recovery, exact API/SQLite values, reload, model outage and recovery, routine supersets, proposal evidence, approval persistence, and offline synchronization.
-- Demo recording: **145.32 seconds**, 430 × 932, VP9 WebM. Full decode completed without errors or premature EOF.
+- Demo recording: **145.84 seconds**, 430 × 932, VP9 WebM. Full decode completed without errors or premature EOF.
 - Visual review: included screenshots show the workout entry, the workout history, and a synthetic recorded workout with supersets and cardio. The media contains only fixtures; no personal training records or account details were used.
 - Gitleaks 8.30.1: no findings in the distributable file tree or the candidate Git history at the final candidate HEAD.
 - Python package consistency: `pip check` passed.
