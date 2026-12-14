@@ -1,24 +1,49 @@
 # Release verification record
 
-This report describes the local portfolio export prepared on 2026-12-14. The export has an independent root commit and no remote. The original private repository and operational installation were left untouched.
+This report covers the local, sanitized portfolio candidate. It is not a publication record. The original private repository and operational installation were not changed.
 
-## Results
+## Candidate identity
 
-- Export inventory: 323 tracked paths. The repository content checker passed for these indexed files.
-- Python suite: 501 tests were run from an archive extraction of the export with the existing Python 3.15 environment. The first run exposed missing frontend compiler packages in the extraction. After copying the exact locked TypeScript 5.9.3 and Node types 22.19.19 packages into ignored temporary validation files, the suite was rerun. This does not prove a clean dependency installation.
-- Frontend behavior suite: all 85 tests passed when the existing Node.js runtime ran the project test script directly against the export and temporary TypeScript package. The `pnpm run` route remained blocked by the package-manager symlink restriction.
-- Background image: source and CC0 1.0 terms are recorded in [asset credits](ASSETS.md). The distributed JPEG has no reported format tags or EXIF marker and matches the documented SHA-256.
-- Personal environment files, local databases, and the original Git history are absent from the export.
+- Baseline received for verification: `e33f3b8`.
+- Current candidate includes two local-only E2E recording-harness fixes and this verification evidence. Its final commit is recorded in the release handoff after the last gate.
+- The candidate has no remote configured. The temporary clean clone points only to this local candidate.
+- The clean clone was created without hard links and installed the locked Python and frontend dependencies in a new environment.
 
-## Blocked checks
+## Verification results
 
-- A fresh Git clone could not be created. Git for Windows returned `NtCreateDirectoryObject` access denied. A `git archive` extraction was used for source validation; it is not a clone.
-- A clean Python dependency install could not reach PyPI because DNS resolution failed. A frozen pnpm install could not create a project symlink because Windows returned `EPERM`.
-- The local Node.js runtime was 24.20.0, while the CI workflow pins 24.22.1. DNS prevented installing the CI-pinned runtime for this run.
-- Typecheck, production build, E2E, PWA, and offline-shell checks were not completed against this export because the full frontend dependency installation was blocked.
-- Gitleaks reports from the preceding candidate scans were empty, but Gitleaks is not installed in this session, so the final new Git history was not rescanned with that tool.
-- No current browser screenshots or demonstration video were produced. The older notes referred to a 2 minute 31 second WebM, but that file was absent from the archived candidate and validation workspace.
+- Repository content checker: passed, all tracked candidate files checked.
+- Tracker contract generator check: passed.
+- Python suite: **501 passed** in the clean clone using the locked dependencies and synthetic fixtures.
+- Frontend behavior suite: **85 passed**.
+- TypeScript check: passed.
+- Production build: passed.
+- Offline shell check: passed.
+- PWA artifact check: passed.
+- E2E: **8 of 8 checks passed** in installed headless Chrome using a disposable SQLite database, synthetic records, and a simulated model. Coverage includes draft recovery, exact API/SQLite values, reload, model outage and recovery, routine supersets, proposal evidence, approval persistence, and offline synchronization.
+- Demo recording: **145.32 seconds**, 430 × 932, VP9 WebM. Full decode completed without errors or premature EOF.
+- Visual review: included screenshots show the workout entry, the workout history, and a synthetic recorded workout with supersets and cardio. The media contains only fixtures; no personal training records or account details were used.
+- Gitleaks 8.30.1: no findings in the distributable file tree or the candidate Git history at the final candidate HEAD.
+- Python package consistency: `pip check` passed.
+- Candidate export inventory and local documentation link checks passed.
+
+## Runtime and environment
+
+The clean clone used Python 3.15.0, Node.js 24.22.1, pnpm 11.25.0, and installed Google Chrome. Python and frontend dependencies came from the project's lock files. Playwright's ffmpeg and temporary portable tooling were kept under the ignored `.test-tmp` directory and are not distributed.
+
+The two E2E-only candidate changes close the browser context and finalize the Playwright video before browser shutdown. They repair evidence finalization; they do not alter product behavior. The E2E assertions remained intact.
+
+## Security and privacy
+
+- The clean clone and all automated checks used synthetic records and a disposable database.
+- No personal database, operational installation, or personal `.env` file was read or modified. Personal environment files are excluded from the candidate.
+- The previous broad scan's 225 heuristic matches were confined to generated/temp or dependency/cache paths and shared one low-entropy placeholder-like value. The matches were not 225 distinct credentials and none are in the distributable candidate. Gitleaks was run against the final distributable files and the complete new candidate history with zero unresolved findings.
+- The status of any value in the excluded personal `.env` was deliberately not inspected; rotate a value if it is known to be an active credential.
+- No remote publication, CI workflow run, or public repository was created.
+
+## Asset provenance
+
+The distributed background image is documented in [asset credits](ASSETS.md), including its source, CC0 1.0 terms, attribution, and checksum. The new portfolio screenshots and demonstration were generated by the synthetic E2E fixture and are documented in [the demo guide](PORTFOLIO_DEMO.md).
 
 ## Limits
 
-The Python suite used the host's existing environment and exact temporary frontend packages, not a clean install. It exercises synthetic records and controlled model behavior. It does not establish real Ollama model quality, medical correctness, or physical iPhone behavior. A successful install and all blocked gates on a machine with available package registries and permitted Git/PNPM operations remain required before publication.
+These checks establish reproducible local installation and automated behavior on the listed Windows toolchain. They do not establish real Ollama/Astra model quality, coaching or medical correctness, physical iPhone behavior, or successful execution of remote GitHub Actions. Those are outside this release verification and no claims about them are made.

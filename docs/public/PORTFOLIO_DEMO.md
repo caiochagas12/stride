@@ -5,7 +5,7 @@ virtual environment, `node_modules`, build output, or local access settings.
 
 ## Create a clean local clone
 
-Use Python 3.15.0, Node.js 24.20.0, pnpm 11.25.0, and installed Google Chrome.
+Use Python 3.15.0, Node.js 24.22.1, pnpm 11.25.0, and installed Google Chrome.
 Run this command from the repository root. It creates an isolated checkout
 inside the ignored `.test-tmp` directory.
 
@@ -74,6 +74,17 @@ recording. No account information or personal workout history is needed.
 
 Review the video and screenshots locally before distribution. This command does
 not upload the recording or expose the application to the public internet.
+
+## Reviewed portfolio media
+
+The checked synthetic run is included with this candidate:
+
+- [Active workout](assets/portfolio-demo/active-workout-synthetic.png)
+- [Workout history](assets/portfolio-demo/workout-history-synthetic.png)
+- [Recorded workout details](assets/portfolio-demo/recording-detail-synthetic.png)
+- [Full 2 minute 25 second demo](assets/portfolio-demo/stride-portfolio-demo.webm)
+
+The recorded workout and screenshots are from the automated disposable fixture. They are not examples of personal workout history or a real model recommendation. Review [the validation record](VALIDATION.md) for the exact checks and limitations.
 
 The local release candidate has no public repository URL. After its owner
 creates and approves a public repository, replace the local clone command with
