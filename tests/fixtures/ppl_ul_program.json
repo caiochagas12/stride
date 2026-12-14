@@ -1,0 +1,347 @@
+{
+  "description": "Prescrição PPL-UL aprovada. Sem histórico, referências de carga, IDs ou dados pessoais. Todas as cargas nos testes são sintéticas.",
+  "routines": [
+    {
+      "id": "ppl-a",
+      "name": "A — Push",
+      "exercises": [
+        {
+          "name": "Plate-Loaded Bench Press",
+          "muscle": "Chest",
+          "load_convention": "Total de anilhas dos dois lados",
+          "sets": 3,
+          "minReps": 6,
+          "maxReps": 10,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 180,
+          "exerciseId": "ppl-plate-loaded-bench-press"
+        },
+        {
+          "name": "Seated Dumbbell Shoulder Press",
+          "muscle": "Shoulders",
+          "load_convention": "Weight per dumbbell",
+          "sets": 2,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 120,
+          "exerciseId": "ppl-seated-dumbbell-shoulder-press"
+        },
+        {
+          "name": "Pec Deck",
+          "muscle": "Chest",
+          "load_convention": "Não informada",
+          "sets": 2,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-pec-deck"
+        },
+        {
+          "name": "Lateral Raise",
+          "muscle": "Shoulders",
+          "load_convention": "Por halter",
+          "sets": 3,
+          "minReps": 12,
+          "maxReps": 20,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-lateral-raise"
+        },
+        {
+          "name": "Rope Pushdown",
+          "muscle": "Triceps",
+          "load_convention": "Carga indicada na torre do cabo",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-rope-pushdown"
+        }
+      ]
+    },
+    {
+      "id": "ppl-b",
+      "name": "B — Pull",
+      "exercises": [
+        {
+          "name": "Machine Row",
+          "muscle": "Back",
+          "load_convention": "Anilhas por lado",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 180,
+          "exerciseId": "ppl-machine-row"
+        },
+        {
+          "name": "Lat Pulldown",
+          "muscle": "Back",
+          "load_convention": "Indicada na máquina",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 120,
+          "exerciseId": "ppl-lat-pulldown"
+        },
+        {
+          "name": "Reverse Fly",
+          "muscle": "Shoulders",
+          "load_convention": "Não informada",
+          "sets": 2,
+          "minReps": 12,
+          "maxReps": 20,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-reverse-fly"
+        },
+        {
+          "name": "Preacher Curl",
+          "muscle": "Biceps",
+          "load_convention": "Por halter",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-preacher-curl"
+        },
+        {
+          "name": "Reverse Wrist Curl",
+          "muscle": "Forearms",
+          "load_convention": "Por halter",
+          "sets": 2,
+          "minReps": 15,
+          "maxReps": 20,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 60,
+          "exerciseId": "ppl-reverse-wrist-curl"
+        }
+      ]
+    },
+    {
+      "id": "ppl-c",
+      "name": "C — Legs",
+      "exercises": [
+        {
+          "name": "Smith Machine Squat",
+          "muscle": "Quads",
+          "load_convention": "Total loaded plates (both sides, excluding bar)",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 2.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 180,
+          "exerciseId": "ppl-smith-machine-squat"
+        },
+        {
+          "name": "Leg Extension",
+          "muscle": "Quads",
+          "load_convention": "Displayed machine load",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-leg-extension"
+        },
+        {
+          "name": "Leg Curl",
+          "muscle": "Hamstrings",
+          "load_convention": "Displayed machine load",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-leg-curl"
+        },
+        {
+          "name": "Standing Machine Calf Raise",
+          "muscle": "Calves",
+          "load_convention": "Displayed machine load",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-standing-machine-calf-raise"
+        },
+        {
+          "name": "Machine Crunch",
+          "muscle": "Abs",
+          "load_convention": "Displayed machine load",
+          "sets": 2,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-machine-crunch"
+        }
+      ]
+    },
+    {
+      "id": "ppl-d",
+      "name": "D — Upper",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "muscle": "Chest",
+          "load_convention": "Por halter",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 180,
+          "exerciseId": "ppl-incline-dumbbell-press"
+        },
+        {
+          "name": "Lat Pulldown",
+          "muscle": "Back",
+          "load_convention": "Indicada na máquina",
+          "sets": 2,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 120,
+          "exerciseId": "ppl-lat-pulldown"
+        },
+        {
+          "name": "Machine Row",
+          "muscle": "Back",
+          "load_convention": "Anilhas por lado",
+          "sets": 2,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 120,
+          "exerciseId": "ppl-machine-row"
+        },
+        {
+          "name": "Lateral Raise",
+          "muscle": "Shoulders",
+          "load_convention": "Por halter",
+          "sets": 3,
+          "minReps": 12,
+          "maxReps": 20,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-lateral-raise"
+        },
+        {
+          "name": "Incline Dumbbell Curl",
+          "muscle": "Biceps",
+          "load_convention": "Por halter",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-incline-dumbbell-curl"
+        },
+        {
+          "name": "Rope Pushdown",
+          "muscle": "Triceps",
+          "load_convention": "Carga indicada na torre do cabo",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-rope-pushdown"
+        }
+      ]
+    },
+    {
+      "id": "ppl-e",
+      "name": "E — Lower",
+      "exercises": [
+        {
+          "name": "Barbell Romanian Deadlift",
+          "muscle": "Hamstrings",
+          "load_convention": "Total loaded plates (both sides, excluding bar)",
+          "sets": 3,
+          "minReps": 8,
+          "maxReps": 12,
+          "targetRirMin": 2.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 180,
+          "exerciseId": "ppl-barbell-romanian-deadlift"
+        },
+        {
+          "name": "Leg Curl",
+          "muscle": "Hamstrings",
+          "load_convention": "Displayed machine load",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-leg-curl"
+        },
+        {
+          "name": "Leg Extension",
+          "muscle": "Quads",
+          "load_convention": "Displayed machine load",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-leg-extension"
+        },
+        {
+          "name": "Standing Machine Calf Raise",
+          "muscle": "Calves",
+          "load_convention": "Displayed machine load",
+          "sets": 3,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-standing-machine-calf-raise"
+        },
+        {
+          "name": "Machine Crunch",
+          "muscle": "Abs",
+          "load_convention": "Displayed machine load",
+          "sets": 2,
+          "minReps": 10,
+          "maxReps": 15,
+          "targetRirMin": 1.0,
+          "targetRirMax": 2.0,
+          "restSeconds": 90,
+          "exerciseId": "ppl-machine-crunch"
+        }
+      ]
+    }
+  ]
+}

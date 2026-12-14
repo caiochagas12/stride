@@ -1,0 +1,51 @@
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/Inter.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("/fonts/RobotoMono.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+.training,
+.tl-dialog {
+  --page-gutter: 16px;
+  --sidebar-width: 224px;
+  --bottom-nav-space: calc(84px + env(safe-area-inset-bottom, 0px));
+  --bg: #cdd2d7;
+  --panel: #e2e5e8;
+  --raised: #f4f5f6;
+  --ink: #28282d;
+  --muted: #5f6268;
+  --border: #b5bbc1;
+  --accent: #e6ff50;
+  --on-accent: #28282d;
+  --card-radius: 20px;
+  color: var(--ink);
+  color-scheme: light;
+  --sans: "Inter", system-ui, sans-serif;
+  --mono: "Roboto Mono", "SFMono-Regular", Consolas, monospace;
+  font-family: var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+:root:has(.training.dark),
+.training.dark,
+.tl-dialog.dark {
+  --bg: #28282d;
+  --panel: #303036;
+  --raised: #393940;
+  --ink: #cdd2d7;
+  --muted: #9da3aa;
+  --border: #47484f;
+  --accent: #e6ff50;
+  --on-accent: #28282d;
+  color-scheme: dark;
+}

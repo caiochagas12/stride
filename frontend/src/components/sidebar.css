@@ -1,0 +1,112 @@
+
+.tl-sidebar-header { display: flex; align-items: center; justify-content: space-between; min-width: 0; }
+.tl-sidebar-toggle { display: none; }
+@media (max-width: 1023px) {
+  .tl-sidebar { background: transparent; border-bottom: 0; }
+  .tl-brand { color: var(--ink); }
+}
+@media (min-width: 1024px) {
+  .training { --sidebar-width: 280px; }
+  .tl-sidebar {
+    padding: 28px 20px;
+    background: var(--panel);
+    color: var(--ink);
+    border-right: 1px solid var(--border);
+    border-radius: 0 24px 24px 0;
+  }
+  .tl-sidebar-header { gap: 12px; }
+  .tl-brand {
+    min-width: 0;
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: -1.2px;
+  }
+  .tl-brand > img {
+    width: 48px;
+    height: 48px;
+    padding: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  .tl-brand > span { color: var(--accent); }
+  .tl-sidebar-toggle {
+    display: grid;
+    place-items: center;
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--raised);
+    color: var(--ink);
+  }
+  .tl-sidebar nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-top: 40px;
+  }
+  .tl-sidebar nav button {
+    justify-content: flex-start;
+    gap: 12px;
+    min-height: 64px;
+    margin: 0;
+    padding: 8px 12px;
+    border: 0;
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 15px;
+    font-weight: 500;
+    text-align: left;
+    background: transparent;
+  }
+  .tl-sidebar nav button > svg {
+    box-sizing: content-box;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    padding: 14px;
+    border-radius: 50%;
+    background: var(--raised);
+    color: var(--ink);
+    stroke-width: 1.8;
+  }
+  .tl-sidebar nav button.chosen,
+  .tl-sidebar nav button[aria-current="page"] {
+    color: var(--on-accent);
+    background: var(--accent);
+    box-shadow: none;
+  }
+  .tl-sidebar nav button.chosen > svg,
+  .tl-sidebar nav button[aria-current="page"] > svg {
+    background: rgb(23 32 0 / 10%);
+    color: var(--on-accent);
+  }
+  .tl-side-bottom { padding-top: 24px; }
+  .training .tl-theme {
+    border-color: var(--border);
+    background: transparent;
+    color: var(--ink);
+    box-shadow: none;
+  }
+  .training .tl-theme:hover { background: var(--raised); border-color: var(--border); }
+  .training.sidebar-collapsed { --sidebar-width: 88px; }
+  .training.sidebar-collapsed .tl-sidebar { padding-inline: 16px; }
+  .training.sidebar-collapsed .tl-sidebar-header { flex-direction: column; }
+  .training.sidebar-collapsed .tl-brand { justify-content: center; font-size: 0; gap: 0; }
+  .training.sidebar-collapsed .tl-brand > span { display: none; }
+  .training.sidebar-collapsed .tl-sidebar-toggle svg { transform: rotate(180deg); }
+  .training.sidebar-collapsed .tl-sidebar nav button { justify-content: center; padding-inline: 0; }
+  .training.sidebar-collapsed .tl-sidebar nav button > span { display: none; }
+  .training.sidebar-collapsed .tl-side-bottom .tl-theme { justify-content: center; padding-inline: 0; }
+  .training.sidebar-collapsed .tl-theme > span:not(.tl-theme-icon) { display: none; }
+}
+.tl-sidebar nav button > svg { width: 24px; height: 24px; padding: 0; border-radius: 0; background: transparent; color: currentColor; }
+@media (min-width: 1024px) {
+  .tl-sidebar nav button { justify-content: center; }
+  .tl-sidebar nav button.chosen > svg, .tl-sidebar nav button[aria-current="page"] > svg { background: transparent; color: currentColor; }
+}

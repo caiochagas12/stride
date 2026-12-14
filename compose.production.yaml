@@ -1,0 +1,18 @@
+name: stride
+services:
+  stride:
+    ports: !override
+      - "127.0.0.1:${STRIDE_PRODUCTION_PORT:-8766}:8766"
+    environment:
+      FITNESS_PUBLIC_PORT: "${STRIDE_PRODUCTION_PORT:-8766}"
+      FITNESS_PRIVATE_HOST: "${FITNESS_PRIVATE_HOST:?Defina FITNESS_PRIVATE_HOST em .docker.env e use scripts/stride_docker.ps1 -Action start}"
+      FITNESS_START_WORKER: "0"
+      STRIDE_OPENBOT_WEBHOOK_URL: "${STRIDE_OPENBOT_WEBHOOK_URL:-}"
+      STRIDE_OPENBOT_WEBHOOK_SECRET: "${STRIDE_OPENBOT_WEBHOOK_SECRET:-}"
+      FITNESS_BACKUP_DIR: "/backup"
+    volumes: !override
+      - data:/data
+      - ./backups/automatic:/backup
+    restart: unless-stopped
+volumes:
+  data:

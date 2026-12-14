@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: Python, frontend, and generated contract
+    runs-on: windows-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Check out source
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.15'
+
+      - name: Set up Node.js
+        uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444
+        with:
+          node-version: '24.22.1'
+
+      - name: Install pnpm
+        run: npm install --global pnpm@11.25.0
+
+      - name: Install Python dependencies
+        run: |
+          python -m venv .venv
+          .\.venv\Scripts\python.exe -m pip install --requirement requirements-lock.txt
+
+      - name: Install frontend dependencies
+        run: pnpm --dir frontend install --frozen-lockfile
+
+      - name: Check repository content
+        run: .\.venv\Scripts\python.exe scripts/check_repository_content.py
+
+      - name: Check generated contract
+        run: .\.venv\Scripts\python.exe scripts/generate_tracker_contract.py --check
+
+      - name: Test Python with disposable data
+        run: |
+          New-Item -ItemType Directory -Path .test-tmp -Force | Out-Null
+          $env:TEMP = (Resolve-Path .test-tmp).Path
+          $env:TMP = $env:TEMP
+          .\.venv\Scripts\python.exe -m unittest discover -s tests -v
+
+      - name: Test frontend behavior
+        run: pnpm --dir frontend test
+
+      - name: Type-check and build frontend
+        run: pnpm --dir frontend build
+
+      - name: Test offline shell
+        run: pnpm --dir frontend test:offline-shell
+
+      - name: Check PWA artifacts
+        run: pnpm --dir frontend test:pwa
+
+      - name: Test isolated browser flows
+        run: pnpm --dir frontend test:e2e

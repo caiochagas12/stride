@@ -1,0 +1,30 @@
+{
+  "description": "DADOS EXCLUSIVAMENTE SIMULADOS PARA TESTAR O SOFTWARE. NAO SAO DADOS DO USUARIO.",
+  "sessions": [
+    {
+      "date": "2026-10-12", "routine": "DEMO A", "origin": "simulated",
+      "notes": "Registro fictício de teste.",
+      "exercises": [
+        {"name": "Puxada demonstrativa", "load_convention": "Carga simulada da máquina", "sets": [
+          {"load_kg": 20, "reps": 12, "rir": 3},
+          {"load_kg": 20, "reps": 10, "rir": 2},
+          {"load_kg": 20, "reps": 9, "rir": null}
+        ]},
+        {"name": "Elevação lateral demonstrativa", "sets": [
+          {"load_kg": 3, "reps": 15, "rir": null},
+          {"load_kg": 3, "reps": 12, "rir": 2}
+        ]}
+      ]
+    },
+    {
+      "date": "2026-10-15", "routine": "DEMO B", "origin": "simulated",
+      "notes": "Outro registro fictício de teste.",
+      "exercises": [
+        {"name": "Agachamento demonstrativo", "sets": [
+          {"load_kg": 10, "reps": 10, "rir": 3},
+          {"load_kg": 10, "reps": 9, "rir": 2}
+        ]}
+      ]
+    }
+  ]
+}

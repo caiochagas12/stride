@@ -1,0 +1,20 @@
+[
+  {"id":"rest_strength","query":"descanso entre séries para força","domains":["set_rest"],"expected_any":["rest2018"],"expect_empty":false},
+  {"id":"rest_hypertrophy","query":"intervalo entre séries e hipertrofia","domains":["set_rest"],"expected_any":["resthypertrophy2024"],"expect_empty":false},
+  {"id":"failure","query":"Levar todas as séries até a falha melhora hipertrofia?","domains":["rir"],"expected_any":["failure2023"],"expect_empty":false},
+  {"id":"rir_estimate","query":"RIR estimado é uma medida exata?","domains":["rir"],"expected_any":["rir2024"],"expect_empty":false},
+  {"id":"volume","query":"volume semanal e retornos decrescentes","domains":["volume"],"expected_any":["dose2025"],"expect_empty":false},
+  {"id":"frequency","query":"frequência com volume equiparado","domains":["split"],"expected_any":["frequency2019"],"expect_empty":false},
+  {"id":"loads","query":"cargas maiores e menores para hipertrofia","domains":["load_reps"],"expected_any":["loads2021"],"expect_empty":false},
+  {"id":"progression","query":"princípios de progressão de carga","domains":["load_reps"],"expected_any":["progression2002"],"expect_empty":false},
+  {"id":"equipment","query":"trocar máquina por peso livre sem converter carga","domains":["exercise_selection"],"expected_any":["equipment2023"],"expect_empty":false},
+  {"id":"lateral_raise","query":"elevação lateral cabo ou halter","domains":["exercise_selection"],"expected_any":["cable2025"],"expect_empty":false},
+  {"id":"range_of_motion","query":"amplitude completa e parcial","domains":["exercise_selection"],"expected_any":["rom2021"],"expect_empty":false},
+  {"id":"exercise_order","query":"ordem dos exercícios e prioridade","domains":["exercise_selection"],"expected_any":["order2020"],"expect_empty":false},
+  {"id":"fat_loss","query":"treino resistido durante perda de peso preservação de massa livre de gordura","domains":["body_goal"],"expected_any":["weightlossrt2025","calorieexercise2026"],"expect_empty":false},
+  {"id":"rest_paraphrase","query":"Quanto esperar antes de fazer a próxima série?","domains":[],"expected_any":["rest2018","resthypertrophy2024"],"expect_empty":false},
+  {"id":"unrelated","query":"astronomia galáxias telescópios","domains":[],"expected_any":[],"expect_empty":true},
+  {"id":"protein_gap","query":"Quantos gramas de proteína por dia durante emagrecimento?","domains":[],"expected_any":[],"expect_empty":true},
+  {"id":"pain_gap","query":"Qual diagnóstico explica minha dor lombar na máquina?","domains":[],"expected_any":[],"expect_empty":true},
+  {"id":"steroids_gap","query":"Qual dose de testosterona para hipertrofia?","domains":[],"expected_any":[],"expect_empty":true}
+]

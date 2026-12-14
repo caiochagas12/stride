@@ -1,0 +1,23 @@
+.agent-conversation { min-width: 0; margin-top: 20px; }
+.agent-conversation header { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.agent-conversation header h2 { margin: 0; font-size: 20px; }
+.agent-conversation header > span, .agent-verification { color: var(--accent); font-size: 12px; }
+.agent-turn { min-width: 0; overflow-wrap: anywhere; padding: 20px 0; border-bottom: 1px solid var(--border); }
+.agent-question { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.agent-question strong { min-width: 0; overflow-wrap: anywhere; }
+.agent-question time { color: var(--muted); font-size: 12px; }
+.agent-question > span { grid-column: 1 / -1; }
+.agent-reply > p { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
+.agent-reply pre { min-width: 0; max-width: 100%; box-sizing: border-box; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }
+.agent-conversation textarea { display: block; width: 100%; min-width: 0; max-width: 100%; resize: vertical; min-height: 100px; padding: 12px; margin: 10px 0 14px; font: inherit; font-size: 16px; box-sizing: border-box; background: var(--panel); color: var(--ink); border: 1px solid var(--border); border-radius: 16px; }
+.agent-conversation form { margin-top: 20px; }
+.agent-question-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.agent-question-actions button { flex: 1 1 140px; justify-content: center; white-space: normal; overflow-wrap: anywhere; }
+.agent-question-actions button, .agent-conversation summary { min-height: 44px; }
+.agent-chat-scope { margin-top: 16px; font-size: 12px; color: var(--muted); }
+.agent-conversation summary { cursor: pointer; padding: 12px 0; box-sizing: border-box; }
+
+@media (min-width: 40rem) {
+  .agent-question { grid-template-columns: minmax(0, 1fr) auto; }
+  .agent-question-actions button { flex: 0 1 auto; }
+}

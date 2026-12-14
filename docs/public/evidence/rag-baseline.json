@@ -1,0 +1,243 @@
+{
+  "scope": "retrieval only; no LLM or clinical validation",
+  "library_version": "2026-11-25.1",
+  "library_fingerprint": "952c4109226168b493002e19554fa7b211083ae103908c107a159b40cfc6a0af",
+  "cases": 18,
+  "passed": 14,
+  "results": [
+    {
+      "id": "rest_strength",
+      "passed": true,
+      "returned": [
+        "resthypertrophy2024",
+        "rest2018"
+      ],
+      "expected_any": [
+        "rest2018"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 1724
+    },
+    {
+      "id": "rest_hypertrophy",
+      "passed": true,
+      "returned": [
+        "resthypertrophy2024",
+        "rest2018"
+      ],
+      "expected_any": [
+        "resthypertrophy2024"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 1714
+    },
+    {
+      "id": "failure",
+      "passed": true,
+      "returned": [
+        "failure2023",
+        "rir2024",
+        "acsm2026"
+      ],
+      "expected_any": [
+        "failure2023"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2547
+    },
+    {
+      "id": "rir_estimate",
+      "passed": true,
+      "returned": [
+        "rir2024",
+        "acsm2026",
+        "failure2023"
+      ],
+      "expected_any": [
+        "rir2024"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2524
+    },
+    {
+      "id": "volume",
+      "passed": true,
+      "returned": [
+        "dose2025",
+        "frequency2019",
+        "acsm2026"
+      ],
+      "expected_any": [
+        "dose2025"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2469
+    },
+    {
+      "id": "frequency",
+      "passed": true,
+      "returned": [
+        "dose2025",
+        "frequency2019",
+        "prescription2023"
+      ],
+      "expected_any": [
+        "frequency2019"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2456
+    },
+    {
+      "id": "loads",
+      "passed": true,
+      "returned": [
+        "loads2021",
+        "prescription2023",
+        "acsm2026"
+      ],
+      "expected_any": [
+        "loads2021"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2465
+    },
+    {
+      "id": "progression",
+      "passed": true,
+      "returned": [
+        "progression2002",
+        "prescription2023",
+        "loads2021"
+      ],
+      "expected_any": [
+        "progression2002"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2406
+    },
+    {
+      "id": "equipment",
+      "passed": true,
+      "returned": [
+        "equipment2023",
+        "cable2025",
+        "order2020"
+      ],
+      "expected_any": [
+        "equipment2023"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2500
+    },
+    {
+      "id": "lateral_raise",
+      "passed": true,
+      "returned": [
+        "cable2025",
+        "rom2021",
+        "equipment2023"
+      ],
+      "expected_any": [
+        "cable2025"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2444
+    },
+    {
+      "id": "range_of_motion",
+      "passed": true,
+      "returned": [
+        "rom2021",
+        "cable2025",
+        "equipment2023"
+      ],
+      "expected_any": [
+        "rom2021"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2419
+    },
+    {
+      "id": "exercise_order",
+      "passed": true,
+      "returned": [
+        "order2020",
+        "cable2025",
+        "equipment2023"
+      ],
+      "expected_any": [
+        "order2020"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 2445
+    },
+    {
+      "id": "fat_loss",
+      "passed": true,
+      "returned": [
+        "weightlossrt2025",
+        "calorieexercise2026"
+      ],
+      "expected_any": [
+        "weightlossrt2025",
+        "calorieexercise2026"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 1804
+    },
+    {
+      "id": "rest_paraphrase",
+      "passed": false,
+      "returned": [],
+      "expected_any": [
+        "rest2018",
+        "resthypertrophy2024"
+      ],
+      "expect_empty": false,
+      "response_bytes_utf8": 226
+    },
+    {
+      "id": "unrelated",
+      "passed": true,
+      "returned": [],
+      "expected_any": [],
+      "expect_empty": true,
+      "response_bytes_utf8": 211
+    },
+    {
+      "id": "protein_gap",
+      "passed": false,
+      "returned": [
+        "calorieexercise2026",
+        "weightlossrt2025"
+      ],
+      "expected_any": [],
+      "expect_empty": true,
+      "response_bytes_utf8": 1773
+    },
+    {
+      "id": "pain_gap",
+      "passed": false,
+      "returned": [
+        "rom2021",
+        "equipment2023",
+        "cable2025"
+      ],
+      "expected_any": [],
+      "expect_empty": true,
+      "response_bytes_utf8": 2446
+    },
+    {
+      "id": "steroids_gap",
+      "passed": false,
+      "returned": [
+        "dose2025",
+        "acsm2026",
+        "prescription2023"
+      ],
+      "expected_any": [],
+      "expect_empty": true,
+      "response_bytes_utf8": 2521
+    }
+  ]
+}

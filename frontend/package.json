@@ -1,0 +1,31 @@
+{
+  "name": "fitness-agent-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/test-training.mjs",
+    "test:offline-shell": "node scripts/test-offline-shell.mjs",
+    "test:e2e": "node scripts/test-e2e.mjs",
+    "test:pwa": "node scripts/test-pwa.mjs"
+  },
+  "dependencies": {
+    "framer-motion": "^14.3.0",
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "recharts": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "playwright-core": "1.64.1",
+    "typescript": "5.9.3",
+    "vite": "8.0.13"
+  }
+}

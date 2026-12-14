@@ -1,0 +1,50 @@
+.agent-weekly { margin-bottom: 28px; }
+.agent-weekly > h2 { margin: 0 0 16px; font-size: 20px; }
+.agent-week { border: 1px solid var(--border); border-radius: var(--card-radius); padding: 16px; margin: 12px 0; min-width: 0; background: var(--panel); box-shadow: inset 0 1px rgb(255 255 255 / 3%); }
+.agent-week > header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.agent-week h3 { overflow-wrap: anywhere; margin: 0; font-size: 15px; line-height: 1.5; }
+.agent-week-status { color: var(--muted); font-size: 12px; }
+.agent-week-status[data-status="failed"] { color: #e58b8b; }
+.agent-week-status[data-status="completed"] { color: var(--accent); }
+.agent-week-totals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 20px 0 0; }
+.agent-week-totals > div { min-width: 0; }
+.agent-week-totals dt { color: var(--muted); font-size: 12px; }
+.agent-week-totals dd { margin: 6px 0 0; font: 500 clamp(18px, 5vw, 22px) var(--mono); overflow-wrap: anywhere; }
+.agent-week-missing { color: var(--muted); font-size: 12px; margin: 14px 0 0; }
+.agent-proposal { padding: 16px; margin: 16px 0 0; border: 1px solid var(--border); border-radius: var(--card-radius); overflow-wrap: anywhere; min-width: 0; background: var(--raised); }
+.agent-proposal :is(a, p, li, small) { overflow-wrap: anywhere; }
+.agent-proposal > h3 { margin: 0 0 12px; }
+.agent-proposal p, .agent-proposal li { font-size: 14px; line-height: 1.6; }
+.agent-proposal ul { padding-left: 20px; }
+.agent-proposal summary, .agent-week-history > summary { cursor: pointer; min-height: 44px; padding: 12px 0; box-sizing: border-box; font-size: 13px; }
+.agent-proposal pre { min-width: 0; max-width: 100%; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; }
+.agent-proposal-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.agent-proposal-actions button { min-width: 0; min-height: 48px; flex: 1 1 100px; justify-content: center; white-space: normal; overflow-wrap: anywhere; }
+@media (min-width: 40rem) {
+ .agent-week { padding: 16px; }
+ .agent-proposal { padding: 16px; }
+ .agent-proposal-actions > button { flex: 0 1 auto; }
+ .agent-week-totals { gap: 12px; }
+}
+
+.agent-review-recovery { border-top: 1px solid var(--border); margin-top: 16px; padding-top: 12px; font-size: 13px; overflow-wrap: anywhere; }
+.agent-review-recovery p { color: var(--muted); line-height: 1.5; }
+.agent-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.agent-heading h2 { margin: 0; font-size: 24px; }
+.agent-heading > span { color: var(--muted); font-size: 12px; }
+.agent-workspace > details > summary, .agent-maintenance > summary, .agent-technical > summary,
+.agent-review-issues > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; padding: 8px 0; }
+.agent-maintenance article { border-top: 1px solid var(--border); padding: 14px 0; }
+.agent-maintenance p { font-size: 14px; line-height: 1.6; }
+.agent-workspace .analysis-result h3 { margin: 0 0 8px; font-size: 16px; }
+.agent-workspace .analysis-result > p { line-height: 1.6; font-size: 14px; }
+.agent-conversation-panel { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 8px; }
+
+.jhony-import { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 20px; }
+.jhony-import h3 { margin: 0; font-size: 16px; }
+.jhony-import > p { color: var(--muted); font-size: 13px; line-height: 1.5; }
+.jhony-import textarea { width: 100%; min-height: 160px; margin: 8px 0 12px; box-sizing: border-box; resize: vertical; }
+.jhony-import button { min-height: 44px; }
+.jhony-import .jhony-import-result { color: var(--accent); }
+.jhony-import .jhony-import-result[data-status="proposal_pending"] { color: #e5bc65; }
+.jhony-import .jhony-import-error { color: #e58b8b; }

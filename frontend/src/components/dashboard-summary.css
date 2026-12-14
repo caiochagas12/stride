@@ -1,0 +1,408 @@
+.home-dashboard {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+
+.home-date {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.4;
+  margin-top: -12px;
+}
+
+.home-overview {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.home-start {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--panel);
+}
+
+.home-start-copy > svg {
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.home-start h2 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.home-start p {
+  max-width: 34ch;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.dashboard-actions {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.dashboard-actions button {
+  min-width: 0;
+  min-height: 52px;
+}
+
+.dashboard-actions .home-primary {
+  justify-content: space-between;
+  padding-inline: 18px;
+}
+
+.dashboard-actions .home-secondary {
+  background: transparent;
+  color: var(--muted);
+}
+
+.dashboard-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+}
+
+.dashboard-card {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--panel);
+  overflow-wrap: anywhere;
+}
+
+.dashboard-card h2 {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.dashboard-card strong {
+  display: block;
+  margin-top: 10px;
+  color: var(--ink);
+  font: 500 clamp(22px, 6vw, 27px) var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.dashboard-card strong small {
+  color: var(--muted);
+  font: 400 12px var(--sans);
+}
+
+.dashboard-card time,
+.dashboard-card p,
+.dashboard-latest .home-last-copy span,
+.home-last-stats {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.dashboard-card p {
+  margin: 6px 0 0;
+}
+
+.dashboard-card p.dashboard-empty {
+  margin-top: 12px;
+}
+
+.dashboard-week {
+  grid-column: 1 / -1;
+  padding: 16px;
+}
+
+.dashboard-week-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dashboard-week-heading > strong {
+  margin: -5px 0 0;
+  white-space: nowrap;
+}
+
+.dashboard-week-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin-top: 16px;
+}
+
+.dashboard-week-day {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+.dashboard-week-day[aria-current="date"] {
+  color: var(--ink);
+}
+
+.dashboard-week-mark {
+  width: min(100%, 32px);
+  height: 5px;
+  border-radius: 4px;
+  background: var(--raised);
+}
+
+.dashboard-week-mark[data-active="true"] {
+  background: var(--accent);
+}
+
+.dashboard-measure-state {
+  grid-column: 1 / -1;
+  align-self: center;
+  min-width: 0;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-measure-state button {
+  min-height: 44px;
+  margin-top: 8px;
+}
+
+.dashboard-latest {
+  min-width: 0;
+}
+
+.cardio-stat-card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.cardio-stat-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.cardio-stat-heading h2 {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cardio-stat-heading p {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cardio-stat-heading strong {
+  color: var(--ink);
+  font: 500 34px/40px var(--mono);
+  letter-spacing: -.02em;
+}
+
+.cardio-stat-delta {
+  padding: 5px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 14%, transparent);
+  color: var(--accent);
+  font: 500 12px var(--mono);
+  white-space: nowrap;
+}
+
+.cardio-stat-delta[data-direction="down"],
+.cardio-stat-delta[data-direction="neutral"] {
+  background: var(--raised);
+  color: var(--muted);
+}
+
+.cardio-stat-chart {
+  display: block;
+  width: 100%;
+  height: 96px;
+  margin: 14px 0;
+  overflow: visible;
+}
+
+.cardio-stat-ranges {
+  display: flex;
+  padding: 3px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--raised) 70%, transparent);
+}
+
+.cardio-stat-ranges button {
+  position: relative;
+  flex: 1;
+  min-height: 44px;
+  padding: 7px 0;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cardio-stat-ranges button[aria-pressed="true"] {
+  color: var(--ink);
+}
+
+.cardio-stat-ranges button > span:last-child {
+  position: relative;
+  z-index: 1;
+}
+
+.cardio-stat-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--raised);
+}
+
+.home-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.home-section-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.home-log-link {
+  min-height: 44px;
+  padding-inline: 12px;
+  font-size: 13px !important;
+}
+
+.dashboard-latest article {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--panel);
+}
+
+.home-last-copy,
+.home-last-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.home-last-copy strong {
+  overflow-wrap: anywhere;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.home-last-stats {
+  flex-shrink: 0;
+  align-items: flex-end;
+  text-align: right;
+}
+
+.home-empty {
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--card-radius);
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 14px;
+}
+
+@media (min-width: 48rem) {
+  .home-dashboard { gap: 24px; }
+  .home-overview { gap: 20px; }
+  .home-start { padding: 24px; }
+  .dashboard-summary { gap: 12px; }
+  .dashboard-card { padding: 18px; }
+  .dashboard-week { padding: 20px; }
+  .dashboard-card strong { font-size: 28px; }
+}
+
+@media (min-width: 75rem) {
+  .home-overview {
+    grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+    align-items: stretch;
+  }
+
+  .home-start { min-height: 100%; }
+  .dashboard-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-dashboard * { scroll-behavior: auto; }
+}
+
+@media (max-width: 600px) {
+  .home-start,
+  .dashboard-card,
+  .cardio-stat-card,
+  .dashboard-latest article,
+  .home-empty {
+    background: color-mix(in srgb, var(--panel) 80%, transparent);
+    backdrop-filter: blur(5px);
+  }
+}
+.home-dashboard .home-start,
+.home-dashboard .dashboard-card,
+.home-dashboard .cardio-stat-card,
+.home-dashboard .dashboard-latest article,
+.home-dashboard .home-empty,
+.home-dashboard .activity-panel,
+.home-dashboard .progress-stream,
+.home-dashboard .progress-measure-form {
+  background: color-mix(in srgb, var(--panel) 54%, transparent);
+  border: 1px solid rgb(255 255 255 / 18%);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 10%), 0 8px 24px rgb(0 0 0 / 10%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+  backdrop-filter: blur(16px) saturate(130%);
+}
+@media (max-width: 600px) {
+  .home-date, .home-section-heading h2, .training .tl-heading h1 { color: #f4f2ec; }
+}
+.training.light .home-date,
+.training.light .home-section-heading h2,
+.training.light .tl-heading h1 { color: var(--ink); }
+
+.home-dashboard .home-overview { grid-template-columns: minmax(0, 1fr); }

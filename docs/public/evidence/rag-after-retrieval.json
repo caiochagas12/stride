@@ -1,0 +1,28 @@
+{
+  "scope": "retrieval only; no LLM or clinical validation",
+  "library_version": "2026-11-25.1",
+  "retrieval_version": "2026-11-30.1",
+  "cases": 18,
+  "passed": 18,
+  "case_results": {
+    "rest_strength": ["resthypertrophy2024", "rest2018"],
+    "rest_hypertrophy": ["resthypertrophy2024", "rest2018"],
+    "failure": ["failure2023", "rir2024", "acsm2026"],
+    "rir_estimate": ["rir2024", "acsm2026", "failure2023"],
+    "volume": ["dose2025", "frequency2019", "acsm2026"],
+    "frequency": ["dose2025", "frequency2019", "prescription2023"],
+    "loads": ["loads2021", "prescription2023", "acsm2026"],
+    "progression": ["progression2002", "prescription2023", "loads2021"],
+    "equipment": ["equipment2023", "cable2025", "order2020"],
+    "lateral_raise": ["cable2025", "rom2021", "equipment2023"],
+    "range_of_motion": ["rom2021", "cable2025", "equipment2023"],
+    "exercise_order": ["order2020", "cable2025", "equipment2023"],
+    "fat_loss": ["weightlossrt2025", "calorieexercise2026"],
+    "rest_paraphrase": ["rest2018", "resthypertrophy2024"],
+    "unrelated": [],
+    "protein_gap": [],
+    "pain_gap": [],
+    "steroids_gap": []
+  },
+  "note": "The result was reproduced locally on 2026-11-30. It measures retrieval only."
+}
