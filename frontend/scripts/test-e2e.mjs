@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { readFileSync, writeFileSync, existsSync, renameSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright-core';
@@ -19,6 +19,7 @@ function command(action, run, extra = []) {
   return JSON.parse(execute(python, [control, action, ...(run ? ['--run', run] : []), ...extra]));
 }
 let browser;
+let context;
 let run;
 let page;
 let demoVideo;
@@ -39,7 +40,7 @@ try {
 
 
   browser = await chromium.launch({ channel: 'chrome', headless: true });
-  const context = await browser.newContext({
+  context = await browser.newContext({
     viewport: { width: 430, height: 932 },
     ...(recordDemo ? { recordVideo: { dir: join(evidence, 'video'), size: { width: 430, height: 932 } }, slowMo: 100 } : {}),
   });
@@ -265,11 +266,13 @@ try {
   console.error(error);
   process.exitCode = 1;
 } finally {
+  try { await context?.close(); }
+  catch (error) { console.error('Browser context cleanup failed.', error); process.exitCode = 1; }
   try { await browser?.close(); }
   catch (error) { console.error('Browser cleanup failed.', error); process.exitCode = 1; }
   if (demoVideo && run && !process.exitCode) {
     const target = join(run, 'evidence/stride-portfolio-demo.webm');
-    renameSync(await demoVideo.path(), target);
+    await demoVideo.saveAs(target);
     console.log(JSON.stringify({ video: target, scope: 'Synthetic data and controlled model, recorded in desktop Chrome at a mobile viewport.' }));
   }
   if (run) {
