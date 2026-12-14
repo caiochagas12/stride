@@ -15,5 +15,3 @@ The image depicts gym equipment without visible people. Wikimedia Commons identi
 Other third-party assets retain their notices in [frontend third-party notices](../../frontend/THIRD_PARTY_NOTICES.md) and the license files beside their source.
 
 SHA-256: 31708B0C7ECF60EB4C687FFF1DA596A67723E6FA3BC9BBE61E90FC63A9BB594E
-
-SHA-256: 31708B0C7ECF60EB4C687FFF1DA596A67723E6FA3BC9BBE61E90FC63A9BB594E
