@@ -9,7 +9,7 @@ PRIVATE_PARTS = {'.venv', '.test-tmp', '.verification-runs', 'backups', 'registr
                  'outputs', '__pycache__', 'node_modules', 'dist', '.training-tests', '.vite'}
 ROOT_FILES = {'dockerfile', 'compose.yaml', 'compose.production.yaml', '.docker.env.example', '.dockerignore', '.gitignore', '.gitattributes', 'readme.md', 'contributing.md', 'agents.md',
               'requirements.txt', 'requirements-dev.txt', 'requirements-lock.txt',
-              'abrir fitness agent.cmd'}
+              'abrir fitness agent.cmd', 'license'}
 SOURCE_DIRS = {'.agents', '.github', 'demo', 'docs', 'fitness_agent', 'frontend', 'scripts', 'tests'}
 TEXT_RULES = {
     'GitHub credential': re.compile(r'\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b'),
